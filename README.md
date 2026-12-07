@@ -192,13 +192,11 @@ android:padding="16dp">
 ```
 ## OUTPUT
 ### MainActivity.java
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0948ca3e-4716-4704-971c-73d14edea7cf" />
+<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/792965e5-a0dc-474c-bab3-9be3b8cd19b4" />
 
-### activity_main.xml
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/73e23df4-e5e1-468b-bf4b-af02c72a949e" />
 
 ### Execution
-<img width="374" height="779" alt="image" src="https://github.com/user-attachments/assets/5682bf07-c8f9-443d-83ed-50c8a5209157" />
+<img width="1365" height="768" alt="image" src="https://github.com/user-attachments/assets/7d8626bd-62b1-4a08-8248-49fcd7132ae1" />
 
 ## RESULT
 Thus a Simple Android Application to create your own simple calculator using Android Studio is developed and executed successfully.
